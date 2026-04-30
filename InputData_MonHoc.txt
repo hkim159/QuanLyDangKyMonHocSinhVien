@@ -1,0 +1,11 @@
+10
+MH01#Anh van so cap#3#45#0#60#1#0
+MH02#Anh van 1#2#15#30#60#0#0
+MH03#Cau truc du lieu va giai thuat#2#30#0#60#1#0
+MH04#Thuc hanh Cau truc du lieu va giai thuat#2#0#60#60#1#0
+MH05#Dai so tuyen tinh#3#45#0#60#1#0
+MH06#Cau truc roi rac#3#45#0#60#1#0
+MH07#Kien truc may tinh#3#45#0#60#1#0
+MH08#Kinh te chinh tri Mac - Lenin#2#30#0#100#1#0
+MH09#Giao duc the chat 1 (Cau long)#2#0#60#30#1#0
+MH10#Logic hoc#2#30#0#60#0#0

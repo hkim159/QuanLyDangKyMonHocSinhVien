@@ -1,0 +1,63 @@
+﻿cl : command line  warning D9025: overriding '/sdl' with '/GS-'
+  Main.cpp
+  MonHoc.cpp
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\Main.cpp(60,13): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\Main.cpp(308,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+  MonHoc_File.cpp
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\MonHoc_File.cpp(15,4): warning C4473: 'fscanf' : not enough arguments passed for format string
+      D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\MonHoc_File.cpp(15,4):
+      placeholders and their parameters expect 9 variadic arguments, but 8 were provided
+      D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\MonHoc_File.cpp(15,4):
+      the missing variadic argument 9 is required by format string '%d'
+  
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\MonHoc_File.cpp(5,12): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\MonHoc_File.cpp(11,2): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\MonHoc_File.cpp(14,3): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\MonHoc_File.cpp(31,12): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  MonHoc_SapXep.cpp
+  MonHoc_TimKiem.cpp
+  MonHoc_XoaHuy.cpp
+  MonHoc_Sua.cpp
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\MonHoc_Sua.cpp(20,2): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\MonHoc_Sua.cpp(22,2): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\MonHoc_Sua.cpp(24,2): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\MonHoc_Sua.cpp(26,2): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  MonHoc_Them.cpp
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\MonHoc_Them.cpp(14,2): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\MonHoc_Them.cpp(16,2): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\MonHoc_Them.cpp(18,2): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\MonHoc_Them.cpp(20,2): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  SinhVien.cpp
+  SinhVien_DangKyMonHoc.cpp
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\SinhVien_DangKyMonHoc.cpp(45,3): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\SinhVien_DangKyMonHoc.cpp(54,3): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\SinhVien_DangKyMonHoc.cpp(106,3): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\SinhVien_DangKyMonHoc.cpp(119,4): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  SinhVien_File.cpp
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\SinhVien_File.cpp(8,12): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\SinhVien_File.cpp(14,2): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\SinhVien_File.cpp(18,3): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\SinhVien_File.cpp(26,3): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\SinhVien_File.cpp(29,4): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\SinhVien_File.cpp(6,11): warning C4101: 'x': unreferenced local variable
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\SinhVien_File.cpp(39,12): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  SinhVien_SapXep.cpp
+  SinhVien_Sua.cpp
+  SinhVien_Them.cpp
+  MonHoc_ThongKe.cpp
+  SinhVien_TimKiem.cpp
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\SinhVien_TimKiem.cpp(49,2): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\SinhVien_TimKiem.cpp(56,3): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  SinhVien_Xoa.cpp
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\SinhVien_Xoa.cpp(64,2): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  System.cpp
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\System.cpp(19,12): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\System.cpp(22,18): warning C4996: 'ctime': This function or variable may be unsafe. Consider using ctime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\System.cpp(34,12): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  WaitingList.cpp
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\WaitingList.cpp(14,2): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\WaitingList.cpp(53,2): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\WaitingList.cpp(61,2): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\QuanLyDangKyMonHoc\WaitingList.cpp(68,2): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  Generating Code...
+  QuanLyDangKyMonHoc.vcxproj -> D:\01AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\Nhom01_MaDT02_BaoCao_CTDLGT\QuanLyDangKyMonHoc\x64\Debug\QuanLyDangKyMonHoc.exe
